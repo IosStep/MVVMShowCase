@@ -57,10 +57,10 @@ class CryptoDetailsTableViewCell: UITableViewCell {
         }
     }
     
-    func configure(_ detail: CryptoDetail){
-        nameLabel.text = detail.symbol
-        rankLabel.text = detail.rank
-        changeLabel.text = detail.changePercent24Hr
+    func configure(_ detail: ArticleRecord){
+        nameLabel.text = detail.fields?.authorName
+        rankLabel.text = detail.fields?.name
+        changeLabel.text = detail.fields?.text
     }
     
 }

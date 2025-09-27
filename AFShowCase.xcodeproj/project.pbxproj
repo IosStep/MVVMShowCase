@@ -7,8 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		B0B628892E871710004E62A9 /* CurrencyViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B628882E871710004E62A9 /* CurrencyViewModel.swift */; };
+		B0B6288C2E871DDB004E62A9 /* DetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B6288B2E871DDB004E62A9 /* DetailViewController.swift */; };
 		B0C5336E2BE9F95500780372 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0C5336D2BE9F95500780372 /* AppDelegate.swift */; };
-		B0C533722BE9F95500780372 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0C533712BE9F95500780372 /* ViewController.swift */; };
+		B0C533722BE9F95500780372 /* CurrencyViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0C533712BE9F95500780372 /* CurrencyViewController.swift */; };
 		B0C533772BE9F95700780372 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B0C533762BE9F95700780372 /* Assets.xcassets */; };
 		B0C5337A2BE9F95700780372 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = B0C533782BE9F95700780372 /* LaunchScreen.storyboard */; };
 		B0C533832BE9F9F700780372 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = B0C533822BE9F9F700780372 /* SnapKit */; };
@@ -19,9 +21,11 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		B0B628882E871710004E62A9 /* CurrencyViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyViewModel.swift; sourceTree = "<group>"; };
+		B0B6288B2E871DDB004E62A9 /* DetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViewController.swift; sourceTree = "<group>"; };
 		B0C5336A2BE9F95500780372 /* AFShowCase.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AFShowCase.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B0C5336D2BE9F95500780372 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		B0C533712BE9F95500780372 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		B0C533712BE9F95500780372 /* CurrencyViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrencyViewController.swift; sourceTree = "<group>"; };
 		B0C533762BE9F95700780372 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		B0C533792BE9F95700780372 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		B0C5337B2BE9F95700780372 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -43,6 +47,49 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		B0B628842E871659004E62A9 /* CurrencyScreen */ = {
+			isa = PBXGroup;
+			children = (
+				B0B628872E871677004E62A9 /* viewModel */,
+				B0B628862E871672004E62A9 /* view */,
+				B0B628852E87166C004E62A9 /* model */,
+			);
+			path = CurrencyScreen;
+			sourceTree = "<group>";
+		};
+		B0B628852E87166C004E62A9 /* model */ = {
+			isa = PBXGroup;
+			children = (
+				B0C5338D2BE9FAE300780372 /* CryptoModel.swift */,
+			);
+			path = model;
+			sourceTree = "<group>";
+		};
+		B0B628862E871672004E62A9 /* view */ = {
+			isa = PBXGroup;
+			children = (
+				B0C5338F2BE9FE8F00780372 /* CryptoDetailsTableViewCell.swift */,
+				B0C533712BE9F95500780372 /* CurrencyViewController.swift */,
+			);
+			path = view;
+			sourceTree = "<group>";
+		};
+		B0B628872E871677004E62A9 /* viewModel */ = {
+			isa = PBXGroup;
+			children = (
+				B0B628882E871710004E62A9 /* CurrencyViewModel.swift */,
+			);
+			path = viewModel;
+			sourceTree = "<group>";
+		};
+		B0B6288A2E871D89004E62A9 /* DetailScreen */ = {
+			isa = PBXGroup;
+			children = (
+				B0B6288B2E871DDB004E62A9 /* DetailViewController.swift */,
+			);
+			path = DetailScreen;
+			sourceTree = "<group>";
+		};
 		B0C533612BE9F95500780372 = {
 			isa = PBXGroup;
 			children = (
@@ -62,11 +109,10 @@
 		B0C5336C2BE9F95500780372 /* AFShowCase */ = {
 			isa = PBXGroup;
 			children = (
+				B0B6288A2E871D89004E62A9 /* DetailScreen */,
+				B0B628842E871659004E62A9 /* CurrencyScreen */,
 				B0C5336D2BE9F95500780372 /* AppDelegate.swift */,
-				B0C533712BE9F95500780372 /* ViewController.swift */,
-				B0C5338F2BE9FE8F00780372 /* CryptoDetailsTableViewCell.swift */,
 				B0C5338B2BE9FA8E00780372 /* AFManager.swift */,
-				B0C5338D2BE9FAE300780372 /* CryptoModel.swift */,
 				B0C533762BE9F95700780372 /* Assets.xcassets */,
 				B0C533782BE9F95700780372 /* LaunchScreen.storyboard */,
 				B0C5337B2BE9F95700780372 /* Info.plist */,
@@ -152,11 +198,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B0C533722BE9F95500780372 /* ViewController.swift in Sources */,
+				B0C533722BE9F95500780372 /* CurrencyViewController.swift in Sources */,
+				B0B628892E871710004E62A9 /* CurrencyViewModel.swift in Sources */,
 				B0C533902BE9FE8F00780372 /* CryptoDetailsTableViewCell.swift in Sources */,
 				B0C5338C2BE9FA8E00780372 /* AFManager.swift in Sources */,
 				B0C5336E2BE9F95500780372 /* AppDelegate.swift in Sources */,
 				B0C5338E2BE9FAE300780372 /* CryptoModel.swift in Sources */,
+				B0B6288C2E871DDB004E62A9 /* DetailViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
